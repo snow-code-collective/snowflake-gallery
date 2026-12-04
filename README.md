@@ -13,12 +13,13 @@ No drawing, only SQL.
 <!-- gallery:start -->
 ### Newest flake
 
-<a href="flakes/KamilDataAnalyst/wywazony-szron/"><img src="flakes/KamilDataAnalyst/wywazony-szron/hero.svg" width="760" alt="Wyważony Szron"></a>
+<a href="flakes/kamila-dudzinska/basniowa-gwiazdka-ze-sniegu/"><img src="flakes/kamila-dudzinska/basniowa-gwiazdka-ze-sniegu/hero.svg" width="760" alt="*** Baśniowa gwiazdka ze śniegu ***"></a>
 
-### All flakes (4)
+### All flakes (5)
 
 <table>
-<tr><td align="center" valign="top" width="25%"><a href="flakes/KamilDataAnalyst/wywazony-szron/"><img src="flakes/KamilDataAnalyst/wywazony-szron/flake.svg" width="160" alt="Wyważony Szron"></a><br><b>Wyważony Szron</b><br><a href="https://github.com/KamilDataAnalyst">@KamilDataAnalyst</a></td><td align="center" valign="top" width="25%"><a href="flakes/dawidrcj/lodowa-siec/"><img src="flakes/dawidrcj/lodowa-siec/flake.svg" width="160" alt="Lodowa sieć"></a><br><b>Lodowa sieć</b><br><a href="https://github.com/dawidrcj">@dawidrcj</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/nested-stars/"><img src="flakes/Waderlla/nested-stars/flake.svg" width="160" alt="Nested stars"></a><br><b>Nested stars</b><br><sub>Gwiazdy w gwieździe</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="flakes/kamila-dudzinska/basniowa-gwiazdka-ze-sniegu/"><img src="flakes/kamila-dudzinska/basniowa-gwiazdka-ze-sniegu/flake.svg" width="160" alt="*** Baśniowa gwiazdka ze śniegu ***"></a><br><b>*** Baśniowa gwiazdka ze śniegu ***</b><br><a href="https://github.com/kamila-dudzinska">@kamila-dudzinska</a></td><td align="center" valign="top" width="25%"><a href="flakes/KamilDataAnalyst/wywazony-szron/"><img src="flakes/KamilDataAnalyst/wywazony-szron/flake.svg" width="160" alt="Wyważony Szron"></a><br><b>Wyważony Szron</b><br><a href="https://github.com/KamilDataAnalyst">@KamilDataAnalyst</a></td><td align="center" valign="top" width="25%"><a href="flakes/dawidrcj/lodowa-siec/"><img src="flakes/dawidrcj/lodowa-siec/flake.svg" width="160" alt="Lodowa sieć"></a><br><b>Lodowa sieć</b><br><a href="https://github.com/dawidrcj">@dawidrcj</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/nested-stars/"><img src="flakes/Waderlla/nested-stars/flake.svg" width="160" alt="Nested stars"></a><br><b>Nested stars</b><br><sub>Gwiazdy w gwieździe</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
 </table>
 <!-- gallery:end -->
 
